@@ -91,3 +91,9 @@ skill-lhb-seat-classifier/
 
 Community Project，未经 QuantSkills 官方审核/认证/背书。席位识别基于公开游资复盘流传的席位整理，
 **会随时间变动，须持续核对**，不构成对个人/机构的指认，更不构成投资建议。
+
+## 许可与维护
+
+本版本整体按 [GPL-3.0-only](LICENSE) 分发。原有 MIT 代码的版权和许可声明见 [NOTICE.md](NOTICE.md)。第三方数据仍遵循来源方的使用条款。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+Cursor、Claude Code、Codex、Hermes 和 OpenClaw 共用根目录 [SKILL.md](SKILL.md)。请保留完整目录，按 [加载说明](agents/portable-loader.md) 从仓库根目录运行。

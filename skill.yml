@@ -3,9 +3,10 @@ metadata:
   organization: QuantSkills
   organization_url: https://github.com/quantskills
   repository: skill-lhb-seat-classifier
+  repository_url: https://github.com/quantskills/skill-lhb-seat-classifier
   project_type: skill
   collection: dragon-tiger
-  license: MIT
+  license: GPL-3.0-only
   status: community-project
   maintainer: pandaAI-homework
 
@@ -36,6 +37,8 @@ runtimes:
   claude-code: { declaration: 开发产物/SKILL.md, invoke: cli }
   codex:       { declaration: SKILL.md, invoke: cli }
   cursor:      { declaration: SKILL.md, invoke: cli }
+  hermes:      { declaration: SKILL.md, invoke: cli }
+  openclaw:    { declaration: SKILL.md, invoke: cli }
 
 known_limitations:
   - 席位—游资对应关系随时间变动，身份库需持续维护
