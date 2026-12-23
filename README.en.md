@@ -33,3 +33,9 @@ python scripts/run_production.py --start 20260501 --end 20260914
 Community Project, not audited/endorsed by QuantSkills. Seat identity is based on publicly
 circulated hot-money seat lists, which change over time and must be verified continuously.
 Research/education only, not investment advice.
+
+## License and maintenance
+
+This distribution is licensed under [GPL-3.0-only](LICENSE). See [NOTICE.md](NOTICE.md) for the original MIT terms and attribution. Third-party data remains subject to its source terms. [abgyjaguo](https://github.com/abgyjaguo) maintains the QuantSkills release.
+
+Cursor, Claude Code, Codex, Hermes and OpenClaw share the root [SKILL.md](SKILL.md). Keep the package intact and follow the [loader instructions](agents/portable-loader.md) from the repository root.
